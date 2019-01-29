@@ -8,7 +8,7 @@ Useless machine is any gadget which has no particular function or malfunctions. 
 Internet, Online and technical blogs, YouTube videos.
 
 ## Existing Solutions
-### Fidget Spinning Bot
+## Fidget Spinning Bot
 ![fidget spinning bot](https://user-images.githubusercontent.com/46933228/51920365-3f7e6900-240b-11e9-8af8-0dbb8c4fcef5.jpg)
 
 #### Principle
@@ -16,10 +16,21 @@ It has a very simple principle which is to simply move the servo motors back and
 
 This is a simple gadget or robot which spins one's fidget spinner till infinity, preventing one from wasting their time spinning the spinner. This has few simple basic electronic components like motors and arduino and a bit of crafting skills like cutting and drilling. This robot works on simple and basic arduino code and could be useless keeping in mind that the fidget spinner already has no purpose other than spinning.
 
-### Unplugger
-![Unplugger](![download](https://user-images.githubusercontent.com/46927877/51929960-75c5e380-241f-11e9-9c51-ea36c5f73a25.jpg))
+## Leave Me Alone Box
+![Leave me alone box](https://cdn.instructables.com/FRU/F6ZO/G3KYC347/FRUF6ZOG3KYC347.LARGE.jpg?auto=webp)
 
+### How does it Work?
+Inside the box, there is a geared motor powered by double A batteries and two switches. There is a toggle switch on the top of the box and a micro-switch inside. The switches are positioned to be limit switches for the motorized arm. The toggle causes the motor to reverse, while a micro-switch powers down the circuit when the arm finishes retracting back into the box. When idle, the circuitry is fully powered down. The toggle is reverse direction, and the micro-switch is being held in the off position by the servo arm. By using the common pin and the normally closed pin the micro switch is “OFF” when it’s button is being pushed. When a person turns the toggle switch to the forward position, it also provides power to the motor causing it to rotate the arm towards the toggle switch. As the arm moves away from it's off position it releases the micro-switch providing the backup power needed for the motor to retract after the toggle switch is turned off. When the toggle gets switched off it actually reverses the motor’s direction. The arm reverses direction returning towards it's off position. When the arm runs into the micro-switch it stops.
 
+![Leave me alone box internals-1](https://cdn.instructables.com/FY1/2MSE/G3KY0UJ8/FY12MSEG3KY0UJ8.LARGE.jpg?auto=webp&width=600&crop=3:2)
+
+![Leave me alone box internals-2](https://cdn.instructables.com/FVO/DIOP/G3KYC34M/FVODIOPG3KYC34M.LARGE.jpg?auto=webp&width=600&crop=3:2)
+
+## Unplugger
+
+![Unplugger](https://i.imgur.com/nYG67DA.gif)
+
+This machine was built to unplug itself when turned on.
 
 
 
