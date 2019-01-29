@@ -11,7 +11,7 @@ Internet, Online and technical blogs, youtube videos.
 ### Fidget Spinning Bot
 ![fidget spinning bot](https://user-images.githubusercontent.com/46933228/51920365-3f7e6900-240b-11e9-8af8-0dbb8c4fcef5.jpg)
 
-#### principle
+#### Principle
 It has a very simple principle which is to simply move the servo motors back and forward.
 
 This is a simple gadget or robot which spins one's fidget spinner till infinity, preventing one from wasting their time spinning the spinner. This has few simple basic electronic components like motors and arduino and a bit of crafting skills like cutting and drilling. This robot works on simple and basic arduino code and could be useless keeping in mind that the fidget spinner already has no purpose other than spinning.
