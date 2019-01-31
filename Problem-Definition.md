@@ -8,4 +8,4 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 4.|When do you want to use the machine ? | During leisure and stressful situations | Objective |
 5.|Should the machine be portable ?| Yes | Objective |
 6.|What size should the gadget be ?| It should be within a size of 2 feet X 2 feet | Constraint |
-7.|What should be the cost of the machine? | The machine should not cost more than Rs.40000 | Constraint |
+7.|What should be the cost of the machine? | The machine should not cost more than Rs.4000 | Constraint |
