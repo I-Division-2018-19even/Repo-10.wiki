@@ -30,6 +30,17 @@ Sl.No. | Objectives |
 1.|Entertainment |
 2.|User Friendliness |
 3.|Cost-Efficiency |
+4.| Size |
+
+### Prioritizing 
+Objectives | Entertainment | User Friendliness | Cost-Efficiency | Size | Score |
+-----------|---------------|--------------------|----------------|------|-------|
+Entertainment| 
+User Friendliness |
+Cost Efficiency |
+Size |
+ 
+
 
 
  
