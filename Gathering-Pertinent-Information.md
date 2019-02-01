@@ -49,6 +49,14 @@ It is a machine which balances a round object like balls on a flat surface. The 
 
 # Direct Solutions
 
+## 1. Televison 
+
+Television or TV (also known as "idiot box") is a telecommunication medium used for transmitting moving images in black and white or in colour, and in two or three dimensions and sound. Television is a mass medium for advertising, entertainment and news.
+
+![Televison](https://cdn.shopify.com/s/files/1/2422/7737/products/LT-65M877_Smart_TV_-_front_2048x.jpg?v=1534444343)
+Fig.6 Television
+
+
 
 
 
