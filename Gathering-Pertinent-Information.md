@@ -56,7 +56,17 @@ Television or TV (also known as "idiot box") is a telecommunication medium used 
 ![Televison](https://cdn.shopify.com/s/files/1/2422/7737/products/LT-65M877_Smart_TV_-_front_2048x.jpg?v=1534444343)
 Fig.6 Television
 
+Television is an amazing window on the world. At the flick of a button, we can watch rovers landing on the Mars, see athletes breaking records, or listen to world leaders making historic speeches. The basic idea of television is "radio with pictures". Television is really a three-part invention: the TV camera that turns a picture and sound into a signal; the TV transmitter that sends the signal through the air; and the TV receiver (the TV set in our home) that captures the signal and turns it back into picture and sound. TV creates moving pictures by repeatedly capturing still pictures and presenting these frames to our eyes so quickly that they seem to be moving. The images are flickering on the screen so fast that they fuse together in our brain to make a moving picture.
 
+## 2. Fidget Spinner
+
+A fidget spinner is a toy that consists of a ball bearing in the center of a multi-lobed flat structure made from metal or plastic designed to spin along its axis with little effort.
+
+![Fidget Spinner](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Fidget_spinner_red%2C_cropped.jpg/330px-Fidget_spinner_red%2C_cropped.jpg)
+
+Fig.7 Fidget Spinner
+
+The toy has been promoted as helping people who have trouble focusing or those who fidget to relieve nervous energy, anxiety, or psychological stress. There are claims that a fidget spinner can help calm down people who have anxiety and other neurological disorders like ADHD and autism.
 
 
 
