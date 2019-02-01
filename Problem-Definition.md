@@ -38,7 +38,14 @@ Objectives | Entertainment | User Friendliness | Cost-Efficiency | Size | Score 
 Entertainment|   -  | 1 | 1 | 1 | 3 |
 User Friendliness | 0 | - | 0 | 1 | 1 |
 Cost Efficiency | 0 | 1 | - | 1 | 2 |
-Size | 0 | 0 | 0 | - | 0 | 
+Size | 0 | 0 | 0 | - | 0 |
+
+### Ranking Objectives 
+1. Entertainment
+2. Cost Efficiency
+3. User Friendliness
+4. Size
+ 
  
 
 
