@@ -12,3 +12,15 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 8.|What should be the maximum weight of the machine | around 1 kg | Constraint |
 9.|What type of entertainment is expected from the machine | Any form of sound, light or having fun element | Function |
 10.|When do you want to use the machine ? | During leisure and stressful situations | Function|
+
+## Basic Survey and Requirments
+
+Sl.No.| Observation from lit.Survey | Requirements |
+------|------------------------------|-------------|
+1.| | |
+2.| | |
+3.| | |
+4.| | |
+5.| | |
+
+ 
