@@ -17,8 +17,8 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 
 Sl.No.| Observation from lit.Survey | Requirements |
 ------|------------------------------|-------------|
-1.| | |
-2.| | |
+1.| Based on the cost of competing products in market| Cost of product should lie between Rs 3000 to Rs 4000|
+2.|Based on the size of other product and the product that can easily fit anywhere |The product size must be within 2 feet X 2 feet |
 3.| | |
 4.| | |
 5.| | |
