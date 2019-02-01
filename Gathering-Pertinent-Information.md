@@ -54,7 +54,92 @@ It is a machine which balances a round object like balls on a flat surface. The 
 This unique LED coffee table can create beautiful atmosphere 
 It is controlled via a custom-made Android application, so we can easily change the reactive color, or the background color, and we can even adjust the brightness.
 
+![Coffee table](https://creativityhero.com/wp-content/uploads/2018/01/DIY-Interactive-LED-Coffee-Table-Photo-Featured-2.jpg)
+Fig.6 Interactive coffee table
+
+Here are the materials used:
+•	MDF board (your local hardware store)
+•	Pine board (your local hardware store)
+•	Glass top (your local hardware store)
+•	Arduino Mega Board
+•	Bluetooth Module
+•	Addressable LED Strip Light WS2812B
+•	Infrared proximity sensors
+•	Wood glue
+•	Wood filler
+•	Masking tape
+•	Oil based paint
+•	Rosewood stain
+
+Types of tools used:
+
+•	Circular saw
+•	Random orbit sander
+•	Cordless drill
+•	90 degree angle clamps
+•	Band clamp
+•	F-clamps
+•	Paint roller kit
+•	Pocket hole jig
+•	Soldering iron
+•	Multimeter
+•	Wire strippers
+•	Glue gun
+
+## 2. Faraday’s Guitar
+
+You can make an amateur guitar with a copper string and magnet
  
+![Faraday's Guitar](https://electronicsforu.com/wp-contents/uploads/2016/03/8Z6_Fig-1.jpg)
+
+![Components](https://electronicsforu.com/wp-contents/uploads/2016/03/Z5A_Fig-2.jpg)
+
+![Parts list](https://electronicsforu.com/wp-contents/uploads/2016/03/F2Z_Parts.jpg)
+
+### Working principle
+
+Presented here is an electronic circuit that demonstrates Faraday’s law of electromagnetic induction and gives musical output. The law talks about electromagnetic induction and production of electromotive force (EMF) across a conductor when it is exposed to a varying magnetic field.
+
+## 3. Smart Phone Controlled Arduino Mood Light with Alarm
+
+A Mood Lamp which could change colors based on the time of the day and can also be controlled form the mobile phone.
+
+![Alarm](https://circuitdigest.com/sites/default/files/inlineimages/Smart-Phone-Controlled-Arduino-Mood-Light-with-Alarm.jpg)
+
+### Working
+
+The tiny LED’s have an inbuilt driver IC which helps us to control each LED individually and can produce a wide spectrum of colors.
+
+### Materials Required
+
+Enough science we are supposed to be working with electronics, so let’s gather the required components.
+	Neo Pixel LEDs
+	Arduino
+	DS3231 RTC module
+	HC-05 Bluetooth Module
+	LDR
+	100K resistor
+	12V Power supply.
+
+## 4. Snake Game on 8x8 Matrix using Arduino
+
+![snake game](https://circuitdigest.com/sites/default/files/inlineimages/snake-game-8x8-matrix-led-display.jpg)
+
+ Components Used:
+	Arduino UNO
+	8x8 LED Dot Matrix Display
+	Shift Register 74HC595
+	16x2 LCD
+	POT 1K
+	Push Buttons
+	Connecting wires
+	Bread Board
+	Power Supply
+
+### Working Explanation:
+
+This is little complicated game to build. To make this project, we have to use a 8x8 red colour dot matrix display for displaying the snake and its food dot, a LCD for displaying the points or score, 5 push buttons for giving directions and start the game and finally an Arduino UNO for controlling the whole the process.
+
 
 # Direct Solutions
 
@@ -63,7 +148,7 @@ It is controlled via a custom-made Android application, so we can easily change 
 Television or TV (also known as "idiot box") is a telecommunication medium used for transmitting moving images in black and white or in colour, and in two or three dimensions and sound. Television is a mass medium for advertising, entertainment and news.
 
 ![Televison](https://cdn.shopify.com/s/files/1/2422/7737/products/LT-65M877_Smart_TV_-_front_2048x.jpg?v=1534444343)
-Fig.6 Television
+Fig.7 Television
 
 Television is an amazing window on the world. At the flick of a button, we can watch rovers landing on the Mars, see athletes breaking records, or listen to world leaders making historic speeches. The basic idea of television is "radio with pictures". Television is really a three-part invention: the TV camera that turns a picture and sound into a signal; the TV transmitter that sends the signal through the air; and the TV receiver (the TV set in our home) that captures the signal and turns it back into picture and sound. TV creates moving pictures by repeatedly capturing still pictures and presenting these frames to our eyes so quickly that they seem to be moving. The images are flickering on the screen so fast that they fuse together in our brain to make a moving picture.
 
