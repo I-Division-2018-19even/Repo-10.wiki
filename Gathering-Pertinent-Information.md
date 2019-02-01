@@ -47,6 +47,15 @@ Fig.5 Ball Balancing Machine
 
 It is a machine which balances a round object like balls on a flat surface. The surface is tilted by servo motors to move a ball based on video feedback using processing and Arduino.
 
+# DIY Projects
+
+##  1. Interactive LED Coffee Table
+
+This unique LED coffee table can create beautiful atmosphere 
+It is controlled via a custom-made Android application, so we can easily change the reactive color, or the background color, and we can even adjust the brightness.
+
+ 
+
 # Direct Solutions
 
 ## 1. Televison 
