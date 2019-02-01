@@ -35,10 +35,10 @@ Sl.No. | Objectives |
 ### Prioritizing 
 Objectives | Entertainment | User Friendliness | Cost-Efficiency | Size | Score |
 -----------|---------------|--------------------|----------------|------|-------|
-Entertainment| 
-User Friendliness |
-Cost Efficiency |
-Size |
+Entertainment|   -  | 1 | 1 | 1 | 3 |
+User Friendliness | 0 | - | 0 | 1 | 1 |
+Cost Efficiency | 0 | 1 | - | 1 | 2 |
+Size | 0 | 0 | 0 | - | 0 | 
  
 
 
