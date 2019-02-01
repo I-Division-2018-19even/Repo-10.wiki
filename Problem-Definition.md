@@ -56,7 +56,10 @@ Size | 0 | 0 | 0 | - | 0 |
 3. The machine should weigh around 1 kg.
 
 ## PROBLEM DEFINITION VERSION 1.2
-Design an useless machine for entertainment and stress relief 
+Design an useless machine for entertainment and stress relief, which should be user friendly and be affordable.It should cost about Rs.4000. It should occupy a space not more than 2 X 2 feet and should weigh around 1 kg. 
+
+## Functions
+
 
 
  
