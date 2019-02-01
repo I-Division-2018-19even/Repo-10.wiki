@@ -11,7 +11,7 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 7.|What should be the maximum weight of the machine | around 1 kg | Constraint |
 8.|What type of entertainment is expected from the machine | Any form of sound, light or having fun element | Function |
 9.|When do you want to use the machine ? | During leisure and stressful situations | Function|
-10.|Where do you want to use it ?| Offices and work places | Function 5|
+10.|Where do you want to use it ?| Offices and work places, particularly IT industry| Function |
 
 ## Basic Survey and Requirements
 
@@ -45,6 +45,10 @@ Size | 0 | 0 | 0 | - | 0 |
 2. Cost Efficiency
 3. User Friendliness
 4. Size
+
+## PROBLEM DEFINITION VERSION 1.1
+ Design an useless machine for entertainment and stress relief in workplaces, and should be user friendly and cost effective and should occupy as less space as possible.
+
  
  
 
