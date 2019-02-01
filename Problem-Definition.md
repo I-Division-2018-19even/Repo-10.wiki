@@ -3,6 +3,7 @@
 SL.NO|QUESTION | ANSWER | CRITERIA
 ------|----------|----------|---------|
 1.|What is the purpose of the gadget?| Entertainment | Objective |
+2.|What kind of machine do you expect? | Any type of mechatronical device | Objective |
 2.|Which age group do you want to concentrate on? | Middle aged people, around the age of 25-45 | Objective |
 3.|For how long should it be active? | around 5 - 15 min | Objective |
 4.|Should the machine be portable ?| Yes | Objective |
@@ -18,7 +19,7 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 Sl.No.| Observation from lit.Survey | Requirements |
 ------|------------------------------|-------------|
 1.| Based on the cost of competing products in market| Cost of product should lie between Rs 3000 to Rs 4000|
-2.|Based on the size of other product and the product that can easily fit anywhere |The product size must be within 2 feet X 2 feet |
+2.|Based on the size of other product and the product that can easily fit anywhere |The product size must be within 2 X 2 feet |
 3.| | |
 4.| | |
 5.| | |
@@ -47,7 +48,16 @@ Size | 0 | 0 | 0 | - | 0 |
 4. Size
 
 ## PROBLEM DEFINITION VERSION 1.1
- Design an useless machine for entertainment and stress relief in workplaces, and should be user friendly and cost effective and should occupy as less space as possible.
+ Design an useless machine for entertainment and stress relief , and should be user friendly and cost effective and should occupy as less space as possible.
+
+## Constraints
+1. It should not occupy an area more than 2 X 2 feet.
+2. The machine should not cost more than Rs.4000.
+3. The machine should weigh around 1 kg.
+
+## PROBLEM DEFINITION VERSION 1.2
+Design an useless machine for entertainment and stress relief 
+
 
  
  
