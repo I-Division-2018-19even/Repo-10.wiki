@@ -47,6 +47,20 @@ Fig.5 Ball Balancing Machine
 
 It is a machine which balances a round object like balls on a flat surface. The surface is tilted by servo motors to move a ball based on video feedback using processing and Arduino.
 
+# Components and sub-components used
+
+|Sl No. | Components used | Mechanism/Working Principles identified | Links |
+|-|-|-|-|
+|1.| Arduino Mega | The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. | http://www.geeetech.com/wiki/index.php/Arduino_Mega_2560 |
+|2.| IR Sensor | An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received. | https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ |
+|3.| DC Motor | A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. | https://en.wikipedia.org/wiki/DC_motor |
+|4.| 2-Channel Relay | The Arduino Relay module allows a wide range of microcontroller such as Arduino, AVR ,PIC, ARM with digital outputs to control larger loads and devices like AC or DC Motors, electromagnets, solenoids, and incandescent light bulbs. This module is designed to be integrated with 2 relays that it is capable of control 2 relays. | http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module |
+|5.| Potentiometer | A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat. | https://en.wikipedia.org/wiki/Potentiometer |
+|6.| Breadboard | A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. | http://wiring.org.co/learning/tutorials/breadboard/ |
+|7.| Servo Motor | A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors. | https://en.wikipedia.org/wiki/Servomotor |
+|8.| Stepper Motor | Stepper motors are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time. | https://learn.adafruit.com/all-about-stepper-motors/what-is-a-stepper-motor |
+
+
 # DIY Projects
 
 ##  1. Interactive LED Coffee Table
@@ -91,10 +105,13 @@ Types of tools used:
 You can make an amateur guitar with a copper string and magnet
  
 ![Faraday's Guitar](https://electronicsforu.com/wp-contents/uploads/2016/03/8Z6_Fig-1.jpg)
+Fig.7 Faraday's Guitar
 
 ![Components](https://electronicsforu.com/wp-contents/uploads/2016/03/Z5A_Fig-2.jpg)
+Fig.8 Components
 
 ![Parts list](https://electronicsforu.com/wp-contents/uploads/2016/03/F2Z_Parts.jpg)
+Fig.9 Parts list
 
 ### Working principle
 
@@ -105,6 +122,7 @@ Presented here is an electronic circuit that demonstrates Faraday’s law of ele
 A Mood Lamp which could change colors based on the time of the day and can also be controlled form the mobile phone.
 
 ![Alarm](https://circuitdigest.com/sites/default/files/inlineimages/Smart-Phone-Controlled-Arduino-Mood-Light-with-Alarm.jpg)
+Fig.10 Alarm
 
 ### Working
 
@@ -124,6 +142,7 @@ Enough science we are supposed to be working with electronics, so let’s gather
 ## 4. Snake Game on 8x8 Matrix using Arduino
 
 ![snake game](https://circuitdigest.com/sites/default/files/inlineimages/snake-game-8x8-matrix-led-display.jpg)
+Fig.11 Snake Game
 
  Components Used:
 	Arduino UNO
@@ -143,24 +162,54 @@ This is little complicated game to build. To make this project, we have to use a
 
 # Direct Solutions
 
-## 1. Televison 
-
-Television or TV (also known as "idiot box") is a telecommunication medium used for transmitting moving images in black and white or in colour, and in two or three dimensions and sound. Television is a mass medium for advertising, entertainment and news.
-
-![Televison](https://cdn.shopify.com/s/files/1/2422/7737/products/LT-65M877_Smart_TV_-_front_2048x.jpg?v=1534444343)
-Fig.7 Television
-
-Television is an amazing window on the world. At the flick of a button, we can watch rovers landing on the Mars, see athletes breaking records, or listen to world leaders making historic speeches. The basic idea of television is "radio with pictures". Television is really a three-part invention: the TV camera that turns a picture and sound into a signal; the TV transmitter that sends the signal through the air; and the TV receiver (the TV set in our home) that captures the signal and turns it back into picture and sound. TV creates moving pictures by repeatedly capturing still pictures and presenting these frames to our eyes so quickly that they seem to be moving. The images are flickering on the screen so fast that they fuse together in our brain to make a moving picture.
-
-## 2. Fidget Spinner
+## 1. Fidget Spinner
 
 A fidget spinner is a toy that consists of a ball bearing in the center of a multi-lobed flat structure made from metal or plastic designed to spin along its axis with little effort.
 
 ![Fidget Spinner](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Fidget_spinner_red%2C_cropped.jpg/330px-Fidget_spinner_red%2C_cropped.jpg)
 
-Fig.7 Fidget Spinner
+Fig.11 Fidget Spinner
 
 The toy has been promoted as helping people who have trouble focusing or those who fidget to relieve nervous energy, anxiety, or psychological stress. There are claims that a fidget spinner can help calm down people who have anxiety and other neurological disorders like ADHD and autism.
+
+## 2. Rubik's Cube Solver
+
+![Rubik's Cube solver](https://cdn.instructables.com/FOA/F0DV/HWLD2U75/FOAF0DVHWLD2U75.LARGE.jpg?auto=webp&width=933)
+Fig.12 Rubik's Cube Solver
+
+### Materials required 
+
+Electronics:
+
+- Arduino UNO R3
+
+- 2 servos (I used Hitec HS-311's)
+
+- wires
+
+- USB cable
+
+Hardware:
+
+- Popsicle sticks
+
+- Wooden skewers
+
+- Thin plywood
+
+- Wooden wheel (skewer must fit inside the hole)
+
+- Hot glue
+
+- Paper towel roll
+
+Software:
+
+- Arduino IDE - (Algorithms in C++)
+
+- Python 2.7+ and Tkinter - (GUI)
+
+- Pyserial 
 
 
 
