@@ -105,12 +105,15 @@ Types of tools used:
 You can make an amateur guitar with a copper string and magnet
  
 ![Faraday's Guitar](https://electronicsforu.com/wp-contents/uploads/2016/03/8Z6_Fig-1.jpg)
+
 Fig.7 Faraday's Guitar
 
 ![Components](https://electronicsforu.com/wp-contents/uploads/2016/03/Z5A_Fig-2.jpg)
+
 Fig.8 Components
 
 ![Parts list](https://electronicsforu.com/wp-contents/uploads/2016/03/F2Z_Parts.jpg)
+
 Fig.9 Parts list
 
 ### Working principle
@@ -122,6 +125,7 @@ Presented here is an electronic circuit that demonstrates Faraday’s law of ele
 A Mood Lamp which could change colors based on the time of the day and can also be controlled form the mobile phone.
 
 ![Alarm](https://circuitdigest.com/sites/default/files/inlineimages/Smart-Phone-Controlled-Arduino-Mood-Light-with-Alarm.jpg)
+
 Fig.10 Alarm
 
 ### Working
@@ -142,6 +146,7 @@ Enough science we are supposed to be working with electronics, so let’s gather
 ## 4. Snake Game on 8x8 Matrix using Arduino
 
 ![snake game](https://circuitdigest.com/sites/default/files/inlineimages/snake-game-8x8-matrix-led-display.jpg)
+
 Fig.11 Snake Game
 
  Components Used:
@@ -168,14 +173,15 @@ A fidget spinner is a toy that consists of a ball bearing in the center of a mul
 
 ![Fidget Spinner](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Fidget_spinner_red%2C_cropped.jpg/330px-Fidget_spinner_red%2C_cropped.jpg)
 
-Fig.11 Fidget Spinner
+Fig.12 Fidget Spinner
 
 The toy has been promoted as helping people who have trouble focusing or those who fidget to relieve nervous energy, anxiety, or psychological stress. There are claims that a fidget spinner can help calm down people who have anxiety and other neurological disorders like ADHD and autism.
 
 ## 2. Rubik's Cube Solver
 
 ![Rubik's Cube solver](https://cdn.instructables.com/FOA/F0DV/HWLD2U75/FOAF0DVHWLD2U75.LARGE.jpg?auto=webp&width=933)
-Fig.12 Rubik's Cube Solver
+
+Fig.13 Rubik's Cube Solver
 
 ### Materials required 
 
