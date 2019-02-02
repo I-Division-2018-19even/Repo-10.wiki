@@ -1,5 +1,13 @@
 # Problem Definition
-## Useless Machine
+
+Need statement : Useless Machine
+
+Designers : Atul Kumar (916), Divya Reddy (966), Anusha (903), Dhruv Madan (933)
+
+Clients : Raghuraj Sir
+
+Users : Employees of IT company
+
 SL.NO|QUESTION | ANSWER | CRITERIA
 ------|----------|----------|---------|
 1.|What is the purpose of the gadget?| Entertainment | Objective |
@@ -25,12 +33,12 @@ Sl.No.| Observation from lit.Survey | Requirements |
 
 ## List Of Objectives
 
-Sl.No. | Objectives |
--------|------------|
-1.| Entertainment |
-2.| mechatronical device |
-3.| age of 25-45 |
-4.| Portable|
+Objectives 
+
+1. Entertainment 
+2. mechatronical device 
+3. age of 25-45 
+4. Portable
 
 ### Prioritizing 
 Objectives | Entertainment | mechatronics device| age of 25-45 | Portable| Score |
@@ -42,7 +50,7 @@ Portable| 0| 0 | 1 | - | 1 |
 
 ### Ranking Objectives 
 1. age of 25-45
-2.Entertainment
+2. Entertainment
 3. Portable
 4. Mechatronics device
 
