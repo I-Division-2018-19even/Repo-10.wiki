@@ -14,7 +14,7 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 2.|What kind of machine do you expect? | Any type of mechanical device | Objective |
 3.|Which age group do you want to concentrate on? | Middle aged people, around the age of 25-45 | Objective |
 4.|Should the machine be portable ?| Yes | Objective |
-5.|Where do you want to use it ?| Offices and work places, particularly IT industry| Function |
+5.|Where do you want to use it ?| Offices and work places, particularly IT industry| Objective |
 6.|What size should the gadget be ?| It should be within a size of 2 feet X 2 feet | Constraint |
 6.|What should be the cost of the machine? | The machine should not cost more than Rs.4000 | Constraint |
 7.|What should be the maximum weight of the machine? | around 1 kg | Constraint |
