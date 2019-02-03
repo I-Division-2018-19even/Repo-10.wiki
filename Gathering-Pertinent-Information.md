@@ -52,36 +52,52 @@ It is a machine which balances a round object like balls on a flat surface. The 
 ## 1.  Arduino Mega :
  The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. 
  http://www.geeetech.com/wiki/index.php/Arduino_Mega_2560 
-![](https://www.google.com/search?q=Arduino+Mega&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjOjJu8rJ_gAhWKiOAKHZDYD8UQ_AUIDigB&biw=1517&bih=741#)
+
+![](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
 
 
 ## 2. IR Sensor : 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. The emitter is simply an IR LED (Light Emitting Diode) and the detector is simply an IR photodiode which is sensitive to IR light of the same wavelength as that emitted by the IR LED. When IR light falls on the photodiode, The resistances and these output voltages, change in proportion to the magnitude of the IR light received. 
- https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ 
+    https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ 
+
+![](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SX342_.jpg)
 
 ## 3. DC Motor :
  A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. 
- https://en.wikipedia.org/wiki/DC_motor 
+    https://en.wikipedia.org/wiki/DC_motor 
+
+![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
 
 ## 4. 2-Channel Relay :
  The Arduino Relay module allows a wide range of microcontroller such as Arduino, AVR ,PIC, ARM with digital outputs to control larger loads and devices like AC or DC Motors, electromagnets, solenoids, and incandescent light bulbs. This module is designed to be integrated with 2 relays that it is capable of control 2 relays. 
- http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module 
+      http://www.geeetech.com/wiki/index.php/2-Channel_Relay_module 
+
+![](https://core-electronics.com.au/media/catalog/product/cache/1/image/650x650/fe1bcd18654db18f328c2faaaf3c690a/d/e/device17_1000.jpg)
 
 ## 5. Potentiometer :
  A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat. 
- https://en.wikipedia.org/wiki/Potentiometer 
+     https://en.wikipedia.org/wiki/Potentiometer 
+
+![](https://www.taydaelectronics.com/media/catalog/product/cache/1/image/500x500/9df78eab33525d08d6e5fb8d27136e95/A/-/A-1937.jpg.jpg)
 
 ## 6. Breadboard :
  A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate. The breadboard has strips of metal underneath the board and connect the holes on the top of the board. 
  http://wiring.org.co/learning/tutorials/breadboard/ 
 
+![](https://www.norwegiancreations.com/wp-content/uploads/2017/05/bread_expl.jpg)
+
+
 ## 7. Servo Motor :
  A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration. It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors. 
  https://en.wikipedia.org/wiki/Servomotor 
 
+![](https://content.solarbotics.com/products/photos/7f654958712313246f3e29a35278d71c/lrg/25500-dscn3970.JPG)
+
 ## 8. Stepper Motor :
  Stepper motors are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time. 
  https://learn.adafruit.com/all-about-stepper-motors/what-is-a-stepper-motor 
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb4nJY1l1nA7A64Y5Xy_ISRHWqDcl8lnv56E6_o3Z24pQtxxvG)
 
 # DIY Projects
 
