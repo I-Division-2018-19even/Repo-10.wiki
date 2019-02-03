@@ -62,7 +62,7 @@ Objectives | Interactive and entertaining | Aesthetically pleasing| Safety | Por
 
 ## PROBLEM DEFINITION VERSION 1.1
 
-** Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. **
+**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable.**
 
 ## Constraints
 1. It should not occupy an area more than 2 X 2 feet.
