@@ -52,6 +52,7 @@ It is a machine which balances a round object like balls on a flat surface. The 
 ## 1.  Arduino Mega :
  The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 (datasheet). It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. 
  http://www.geeetech.com/wiki/index.php/Arduino_Mega_2560 
+![](https://www.google.com/search?q=Arduino+Mega&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjOjJu8rJ_gAhWKiOAKHZDYD8UQ_AUIDigB&biw=1517&bih=741#)
 
 
 ## 2. IR Sensor : 
