@@ -23,6 +23,7 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 11.|When do you want to use the machine ? | During leisure and stressful situations | Function|
 12.|For how long should it engage people ? | Around 1 min | Function |
 
+
 ## Basic Survey and Requirements
 
 Sl.No.| Observation from lit.Survey | Requirements |
