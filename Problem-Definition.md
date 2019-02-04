@@ -15,13 +15,13 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 3.|Which age group do you want to concentrate on? | Middle aged people, around the age of 25-45 | Objective |
 4.|Should the machine be portable ?| Yes | Objective |
 5.|Should the machine be battery operated? | It should be compatible with both ac mains as well as battery. | Objective|
-5.|Where do you want to use it ?| Offices and work places, particularly IT industry| Objective |
-6.|What should be the size of gadget ?| It should be within a size of 2 feet X 2 feet | Constraint |
-6.|What should be the cost of the machine? | The machine should not cost more than Rs.4000 | Constraint |
-7.|What should be the maximum weight of the machine? | 1 kg | Constraint |
-8.|What type of entertainment is expected from the machine? | Any form of sound, light or having fun element | Function |
-9.|When do you want to use the machine ? | During leisure and stressful situations | Function|
-11.|For how long should it engage people ? | Around 1 min | Function |
+6.|Where do you want to use it ?| Offices and work places, particularly IT industry| Objective |
+7.|What should be the size of gadget ?| It should be within a size of 2 feet X 2 feet | Constraint |
+8.|What should be the cost of the machine? | The machine should not cost more than Rs.4000 | Constraint |
+9.|What should be the maximum weight of the machine? | 1 kg | Constraint |
+10.|What type of entertainment is expected from the machine? | Any form of sound, light or having fun element | Function |
+11.|When do you want to use the machine ? | During leisure and stressful situations | Function|
+12.|For how long should it engage people ? | Around 1 min | Function |
 
 ## Basic Survey and Requirements
 
