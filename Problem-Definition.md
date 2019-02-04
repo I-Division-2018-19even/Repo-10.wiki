@@ -9,7 +9,7 @@ Clients : Raghuraj Sir
 Users : Employees of IT company
 
 SL.NO|QUESTION | ANSWER | CRITERIA
-------|----------|----------|---------|
+|------|----------|----------|---------|
 1.|What is the purpose of the gadget?| The machine should be interactive and entertaining | Objective |
 2.|How do you expect the machine to look? | Machine should be aesthetically pleasing.| Objective |
 3.|Which age group do you want to concentrate on? | Middle aged people, around the age of 25-45 | Objective |
@@ -19,15 +19,17 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 7.|What should be the size of gadget ?| It should be within a size of 2 feet X 2 feet | Constraint |
 8.|What should be the cost of the machine? | The machine should not cost more than Rs.4000 | Constraint |
 9.|What should be the maximum weight of the machine? | 1 kg | Constraint |
-10.|What type of entertainment is expected from the machine? | Any form of sound, light or having fun element | Function |
-11.|When do you want to use the machine ? | During leisure and stressful situations | Function|
-12.|For how long should it engage people ? | Around 5-10 min | Function |
-13.| Do you need a reminder system ? | Yes, after every one minute| Function|
+10.|For how long should it engage people ? | Around 5-10 min | Constraint |
+11.|What type of entertainment is expected from the machine? | Any form of sound, light or having fun element | Function |
+12.| Do you need a reminder system ? | Yes, after every one minute| Function|
+13.| Should the machine give the option between different power sources. | Yes, it should allow to choose between different power sources.| Function|
+14.| Should the machine be manual or automated? | It should be manual| Function|
+ 
 
 ## Basic Survey and Requirements
 
 Sl.No.| Observation from lit.Survey | Requirements |
-------|------------------------------|-------------|
+|------|------|-------------|
 1.| Based on the average break times of office professionals | The machine should be active for 5-10 min|
 2.| It should fit anywhere |The product size must be within 2 X 2 feet |
 3.| It should be portable | Weight not more than one kg |
@@ -69,20 +71,21 @@ Objectives | Interactive and entertaining | Aesthetically pleasing| Safety | Por
 1. It should not occupy an area more than 2 X 2 feet.
 2. The machine should not cost more than Rs.4000.
 3. The machine should weigh around 1 kg.
+4. It should engage people for around 5-10 minutes.
 
 ## PROBLEM DEFINITION VERSION 1.2
 
-**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000.**
+**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. It should engage people for around 5 to 10 minutes.**
 
 ## Functions
 1) The machine should entertain by any form of music, light or fun element. 
-2) It should be able to be used during leisure time.
-3) It should be able to engage people for 1 minute.
+2) It should allow to choose between different power sources.
+3) The machine should be able to take manual inputs.
 4) It should remind you every one minute.
 
 ## PROBLEM DEFINITION VERSION 1.3
 
-**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. The machine should entertain by any form of music, light or fun element. It should be able to be used during leisure time. It should be able to engage people for 5-10 minutes. The machine should also give reminder after one minute.** 
+**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. It should engage people for around 5 to 10 minutes. The machine should entertain by any form of music, light or fun element. It should allow to choose between different power sources. The machine should be able to take manual inputs. The machine should also give reminder after one minute.** 
  
 
 
