@@ -79,10 +79,11 @@ Objectives | Interactive and entertaining | Aesthetically pleasing| Safety | Por
 2) It should be able to be used during leisure time.
 3) It should be able to engage people for 1 minute.
 4) It should be able to last for at least 2 hours on a single charge.
+5) It should remind you every one minute.
 
 ## PROBLEM DEFINITION VERSION 1.3
 
-**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. The machine should entertain by any form of music, light or fun element. It should be able to be used during leisure time. It should be able to engage people for 1 minute and should provide at least two hours battery backup.** 
+**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. The machine should entertain by any form of music, light or fun element. It should be able to be used during leisure time. It should be able to engage people for 1 minute and should provide at least two hours battery backup. The machine should also give reminder after one minute.** 
  
 
 
