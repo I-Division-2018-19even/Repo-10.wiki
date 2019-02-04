@@ -28,7 +28,7 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 
 Sl.No.| Observation from lit.Survey | Requirements |
 ------|------------------------------|-------------|
-1.| It should relieve stress in 1 min | The machine should be active for 1 min|
+1.| Based on the average break times of office professionals | The machine should be active for 5-10 min|
 2.| It should fit anywhere |The product size must be within 2 X 2 feet |
 3.| It should be portable | Weight not more than one kg |
 4.| Based on cost competing products in the market | The cost should not exceed Rs.4000 |
