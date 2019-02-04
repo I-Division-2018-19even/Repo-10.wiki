@@ -4,9 +4,6 @@
 
 Useless machine is any gadget which has no purpose. It could be an engineering joke or have an recreational aspect without any application.
 
-## Sources
-Internet, Online and technical blogs, YouTube videos.
-
 # Existing Solutions
 
 ## 1. Fidget Spinning Bot
