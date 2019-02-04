@@ -22,9 +22,9 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 10.|For how long should it engage people ? | Around 5-10 min | Constraint |
 11.|What type of entertainment is expected from the machine? | Any form of sound, light or having fun element | Function |
 12.| Do you need a reminder system ? | Yes, after every one minute| Function|
-13.| Should the machine give the option between different power sources. | Yes, it should allow to choose between different power sources.| Function|
-14.| Should the machine be manual or automated? | It should be manual| Function|
- 
+13.| Should the machine sense that the switch is on| Yes |Function|
+14.| Should it indicate that the switch is on ?| Yes | Function|
+15.| How should the machine respond ? | It should try to turn it off | Function |
 
 ## Basic Survey and Requirements
 
@@ -79,15 +79,13 @@ Objectives | Interactive and entertaining | Aesthetically pleasing| Safety | Por
 
 ## Functions
 1) The machine should entertain by any form of music, light or fun element. 
-2) It should allow to choose between different power sources.
-3) The machine should be able to take manual inputs.
-4) It should remind you every one minute.
+2) The machine should sense that the switch is turned on.
+3) The machine should be able to indicate that whether its turned on or off.  
+4) The machine should try to turn the switch off.
+5) It should remind you every one minute.
 
 ## PROBLEM DEFINITION VERSION 1.3
 
-**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. It should engage people for around 5 to 10 minutes. The machine should entertain by any form of music, light or fun element. It should allow to choose between different power sources. The machine should be able to take manual inputs. The machine should also give reminder after one minute.** 
- 
-
-
-
+**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. It should engage people for around 5 to 10 minutes. The machine should entertain by any form of music, light or fun element. The machine should try to sense that the switch is turned on and indicate it.
+The machine should also try to turn the switch  off. It should remind after every minute of use.**
  
