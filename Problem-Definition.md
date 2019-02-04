@@ -21,7 +21,7 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 9.|What should be the maximum weight of the machine? | 1 kg | Constraint |
 10.|What type of entertainment is expected from the machine? | Any form of sound, light or having fun element | Function |
 11.|When do you want to use the machine ? | During leisure and stressful situations | Function|
-12.|For how long should it engage people ? | Around 1 min | Function |
+12.|For how long should it engage people ? | Around 5-10 min | Function |
 13.| Do you need a reminder system ? | Yes, after every one minute| Function|
 
 ## Basic Survey and Requirements
@@ -82,7 +82,7 @@ Objectives | Interactive and entertaining | Aesthetically pleasing| Safety | Por
 
 ## PROBLEM DEFINITION VERSION 1.3
 
-**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. The machine should entertain by any form of music, light or fun element. It should be able to be used during leisure time. It should be able to engage people for 1 minute. The machine should also give reminder after one minute.** 
+**Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. The machine should entertain by any form of music, light or fun element. It should be able to be used during leisure time. It should be able to engage people for 5-10 minutes. The machine should also give reminder after one minute.** 
  
 
 
