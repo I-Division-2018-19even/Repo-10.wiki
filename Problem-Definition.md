@@ -22,7 +22,7 @@ SL.NO|QUESTION | ANSWER | CRITERIA
 10.|What type of entertainment is expected from the machine? | Any form of sound, light or having fun element | Function |
 11.|When do you want to use the machine ? | During leisure and stressful situations | Function|
 12.|For how long should it engage people ? | Around 1 min | Function |
-
+13.| Do you need a reminder system ? | Yes, after every one minute| Function|
 
 ## Basic Survey and Requirements
 
