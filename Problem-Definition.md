@@ -80,9 +80,8 @@ Objectives | Interactive and entertaining | Aesthetically pleasing| Safety | Por
 ## Functions
 1) The machine should entertain by any form of music, light or fun element. 
 2) The machine should sense that the switch is turned on.
-3) The machine should be able to indicate that whether its turned on or off.  
-4) The machine should try to turn the switch off.
-5) It should remind you every one minute.
+3) The machine should try to turn the switch off.
+4) It should remind you every one minute.
 
 ## PROBLEM DEFINITION VERSION 1.3
 
