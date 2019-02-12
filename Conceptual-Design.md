@@ -7,6 +7,7 @@
 Functions | Mean 1 | Mean 2| Mean 3 | Mean 4 |
 ---------| -------| ------ |-------- | ------ |
 Storage  |![](https://user-images.githubusercontent.com/46933228/52646593-095fdf80-2f09-11e9-892c-32458b2f4e6c.jpg)|![](https://user-images.githubusercontent.com/46933228/52645652-2eebe980-2f07-11e9-97cb-9f916bb39380.jpg) |  ![](https://user-images.githubusercontent.com/46933228/52646347-99e9f000-2f08-11e9-983f-e8eb710550e6.jpg) |![](https://user-images.githubusercontent.com/46933228/52646349-9b1b1d00-2f08-11e9-86cf-3c55dc4a559f.jpg) |
+Switch Type | toggle switch ![toggle switch](https://cdn.sparkfun.com//assets/parts/2/7/7/7/09276-1.jpg) | push button switch![push button](https://images-na.ssl-images-amazon.com/images/I/219Hg8lpB5L.jpg) | slide switch ![](https://i.ebayimg.com/00/s/NjAwWDYwMA==/z/ROoAAOSwm8VUzM0x/$_35.JPG?set_id=880000500F)| rotary switch ![](https://5.imimg.com/data5/VM/QX/MY-545165/salzer-rotary-switch-500x500.jpg) |
 
 ## User interaction and system behavior
 Sr.no|User Actions|System behavior|
