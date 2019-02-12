@@ -6,8 +6,7 @@
 
 Functions | Mean 1 | Mean 2| Mean 3 | Mean 4 |
 ---------| -------| ------ |-------- | ------ |
-Storage  |![](https://user-images.githubusercontent.com/46933228/52644991-e97aec80-2f05-11e9-8410-03f77419e9cb.jpg)| |
-
+Storage  |![](https://user-images.githubusercontent.com/46933228/52646593-095fdf80-2f09-11e9-892c-32458b2f4e6c.jpg)|![](https://user-images.githubusercontent.com/46933228/52645652-2eebe980-2f07-11e9-97cb-9f916bb39380.jpg) |  ![](https://user-images.githubusercontent.com/46933228/52646347-99e9f000-2f08-11e9-983f-e8eb710550e6.jpg) |![](https://user-images.githubusercontent.com/46933228/52646349-9b1b1d00-2f08-11e9-86cf-3c55dc4a559f.jpg) |
 
 ## User interaction and system behavior
 Sr.no|User Actions|System behavior|
