@@ -6,7 +6,7 @@
 
 Functions | Mean 1 | Mean 2| Mean 3 | Mean 4 |
 ---------| -------| ------ |-------- | ------ |
-Storage  | 
+Storage  | https://user-images.githubusercontent.com/46933228/52644129-44134900-2f04-11e9-9480-483e17ea5f15.jpg | 
 
 
 ## User interaction and system behavior
