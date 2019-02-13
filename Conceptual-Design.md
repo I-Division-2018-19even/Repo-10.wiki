@@ -16,6 +16,9 @@ Sr.no|User Actions|System behavior|
 2.|switch is on|Machine senses that the switch is on and gives out sound to notify,                                   then one of the component of machine comes out and turns off the switch.  If more than one switch is turned on then machine turns off the switches sequentialy. After every minute from the start of the machine,it notifies automatically.|
 3.|Switch off|Machine senses and switches off .|
 
+## Function Tree
+![function tree](https://user-images.githubusercontent.com/46927877/52682774-95542480-2f66-11e9-871d-28e5fd95290a.png)
+
 ## Morphological chart
 
 Functions | Mean 1 | Mean 2| Mean 3 | Mean 4 |
