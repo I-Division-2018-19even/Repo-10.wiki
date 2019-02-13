@@ -2,6 +2,14 @@
 ## Problem Definition:
    *Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg. It should not cost more than Rs. 4000. It should engage people for around 5 to 10 minutes. The machine should entertain by any form of music, light or fun element. The machine should try to sense that the switch is turned on and indicate it. The machine should also try to turn the switch off. It should remind after every minute of use.*
 
+
+## User interaction and system behavior
+Sr.no|User Actions|System behavior|
+|-----|--------|--------|
+1.|user will on the machine|machine senses and then light switches on|
+2.|switch is on|Machine senses that the switch is on and gives out sound to notify,                                   then one of the component of machine comes out and turns off the switch.  If more than one switch is turned on then machine turns off the switches sequentialy. After every minute from the start of the machine,it notifies automatically.|
+3.|Switch off|Machine senses and switches off .|
+
 ## Morphological chart
 
 Functions | Mean 1 | Mean 2| Mean 3 | Mean 4 |
@@ -12,9 +20,16 @@ __Sensing and turning off switch__ | Arduino![](https://store-cdn.arduino.cc/usa
 Horizontal movement | sliding mechanism![](https://user-images.githubusercontent.com/46933228/52651449-34026600-2f12-11e9-9299-3b8a4e2e6f89.jpg) | Slider crank mechanism![](https://upload.wikimedia.org/wikipedia/en/9/96/Slidercrank_animation.gif) | rack and pinion method ![](https://i.makeagif.com/media/7-27-2016/A6V7mE.gif) | *** |
 __Arm__ | simple arm ![](https://user-images.githubusercontent.com/46933228/52651612-7b88f200-2f12-11e9-937d-9c8e4e0dfe51.jpg) | human arm ![](https://user-images.githubusercontent.com/46933228/52651798-d9b5d500-2f12-11e9-8693-b7db169b00fb.jpg) | teddy bear ![](https://user-images.githubusercontent.com/46933228/52651872-ff42de80-2f12-11e9-9823-262e1cd935cd.jpg) | hammer ![](https://user-images.githubusercontent.com/46933228/52651963-2bf6f600-2f13-11e9-81b1-934f55870b4c.jpg) |
 
-## User interaction and system behavior
-Sr.no|User Actions|System behavior|
-|-----|--------|--------|
-1.|user will on the machine|machine senses and then light switches on|
-2.|switch is on|Machine senses that the switch is on and gives out sound to notify,                                   then one of the component of machine comes out and turns off the switch.  If more than one switch is turned on then machine turns off the switches sequentialy. After every minute from the start of the machine,it notifies automatically.|
-3.|Switch off|Machine senses and switches off .|
+### Design 1
+![](https://user-images.githubusercontent.com/46933228/52678511-e7da1480-2f57-11e9-8fc0-eb5d75fcf3a5.jpg)
+
+### Design 2
+![](https://user-images.githubusercontent.com/46933228/52678513-e90b4180-2f57-11e9-9b69-040dc7aaca0f.jpg)
+
+### Design 3
+
+![](https://user-images.githubusercontent.com/46933228/52678514-eb6d9b80-2f57-11e9-8595-1c83f6f454cd.jpg)
+
+### Design 4
+
+![](https://user-images.githubusercontent.com/46933228/52678517-ed375f00-2f57-11e9-9040-2c39c35d62d8.jpg)
