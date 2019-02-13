@@ -10,11 +10,30 @@
 
 
 ## User interaction and system behavior
+
+### 1.Switching on
 Sr.no|User Actions|System behavior|
 |-----|--------|--------|
-1.|user will on the machine|machine senses and then light switches on|
-2.|switch is on|Machine senses that the switch is on and gives out sound to notify,                                   then one of the component of machine comes out and turns off the switch.  If more than one switch is turned on then machine turns off the switches sequentialy. After every minute from the start of the machine,it notifies automatically.|
-3.|Switch off|Machine senses and switches off .|
+1.|Turning the switch on|Sense that switch is on | 
+  |          | | Indicate that switch is on using lights and sound|
+
+### 2. Determining the position of switch
+Sr.no|User Actions|System behavior|
+|-----|--------|--------|
+|2.||Machine determines the position of the switch|
+  |||Moving the hand towards the switch|
+### 3. Turning switch off
+Sr.no|User Actions|System behavior|
+|-----|--------|--------|
+3.||Machine turns off the switch|  
+  |||If more than one switch is turned on then machine turns off the switches sequentially.|
+|||Indicate that switch is off|
+### 4. Notifying
+Sr.no|User Actions|System behavior|
+|-----|--------|--------|
+4.||Machine starts the timer|
+|||Notifies after every 1 min|
+
 
 ## Function Tree
 ![function tree](https://user-images.githubusercontent.com/46927877/52682774-95542480-2f66-11e9-871d-28e5fd95290a.png)
