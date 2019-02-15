@@ -48,3 +48,63 @@ Compatibility | 4| 0 | Datum | 0 | 0 |
 |   4   | Aesthetically pleasing | -| It has structure which isn't much appealing |
 |       | Portable | -- | it has a huge build which make it difficult to move around |
 |       | Compatibility | 0 | It works on the same mechanism |
+
+## Clustering of Sub-Systems
+
+
+
+## List of Sub-systems
+
+* Switching ON system
+* Position determination system
+* Switching OFF system
+* Reminder system
+
+## Interaction between Sub-System
+
+### Switching ON system
+
+|Switching ON system | |Position determination system|Switching OFF system|Reminder system|
+|-|-|-|-|-|
+||Energy Interaction||||
+||Data Interaction||||
+||Material Interaction||||
+||Spatial Interaction||||
+
+#### Explanation:
+
+### Position determination system
+
+|Position determination system | |Switching ON system|Switching OFF system|Reminder system|
+|-|-|-|-|-|
+||Energy Interaction||||
+||Data Interaction||||
+||Material Interaction||||
+||Spatial Interaction||||
+
+#### Explanation:
+
+### Switching OFF system
+
+|Switching OFF system ||Switching ON system |Position determination system|Reminder system|
+|-|-|-|-|-|
+||Energy Interaction||||
+||Data Interaction||||
+||Material Interaction||||
+||Spatial Interaction||||
+
+#### Explanation:
+
+### Reminder system
+
+|Reminder system | |Switching ON system|Position determination system|Switching OFF system|
+|-|-|-|-|-|
+||Energy Interaction||||
+||Data Interaction||||
+||Material Interaction||||
+||Spatial Interaction||||
+
+#### Explanation:
+
+
+
