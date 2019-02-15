@@ -27,4 +27,5 @@ Compatibility | 4| 0 | Datum | 0 | 0 |
 |-------|------------|-------|---------------|
 |1      | Interactive and entertaining | - | there is less entertainment compared to datum |
 |       | Safety | ++ | It has better safety because the turning off mechanism is internal |
+|       | Aesthetically pleasing | 0 | They 
 
