@@ -25,7 +25,26 @@ Compatibility | 4| 0 | Datum | 0 | 0 |
 
 |Design | Objectives | Score | Justification |
 |-------|------------|-------|---------------|
-|1      | Interactive and entertaining | - | there is less entertainment compared to datum |
+|       | Interactive and entertaining | - | there is less entertainment compared to datum |
 |       | Safety | ++ | It has better safety because the turning off mechanism is internal |
-|       | Aesthetically pleasing | 0 | They 
-
+|   1   | Aesthetically pleasing | 0 | They have almost similar appearances |
+|       | Portable | - | As it has a gear mechanism it weighs more |
+|       | Compatibility | 0 | The same mechanism applies to both designs |
+|        |               |   |                                           |
+|       | Interactive and entertaining | datum | |
+|       | Safety | datum | |
+|   2   | Aesthetically pleasing | datum |  |
+|       | Portable | datum | |
+|       | Compatibility | datum | |
+|       |               |   |  |
+|       | Interactive and entertaining |0| t is similar to datum |
+|       | Safety |0 | It has a neutral safety factor |
+|   3   | Aesthetically pleasing | + | It looks better compared to the datum due to its arm |
+|       | Portable | 0 | It has almost same weight as the datum |
+|       | Compatibility | 0 | It works on the same mechanism|
+|       |               |   |  |
+|       | Interactive and entertaining |0|t is similar to datum |
+|       | Safety | +| It is better in safety due to the type of arm being used|
+|   4   | Aesthetically pleasing | -| It has structure which isn't much appealing |
+|       | Portable | -- | it has a huge build which make it difficult to move around |
+|       | Compatibility | 0 | It works on the same mechanism |
