@@ -51,7 +51,7 @@ Compatibility | 4| 0 | Datum | 0 | 0 |
 
 ## Clustering of Sub-Systems
 
-
+![Sub-systems](https://user-images.githubusercontent.com/46927877/52874912-f2272900-3178-11e9-8804-6dad58223dc8.jpeg)
 
 ## List of Sub-systems
 
