@@ -36,7 +36,7 @@ Sr.no|User Actions|System behavior|
 
 
 ## Function Tree
-![function tree](https://user-images.githubusercontent.com/46927877/52682774-95542480-2f66-11e9-871d-28e5fd95290a.png)
+![function tree](https://user-images.githubusercontent.com/46927877/52931093-13eb0080-3371-11e9-80d7-f8e42f74ae13.JPG)
 
 ## Morphological chart
 
