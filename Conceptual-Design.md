@@ -53,12 +53,12 @@ __Arm__ | simple arm ![](https://user-images.githubusercontent.com/46933228/5265
 ![design 1](https://user-images.githubusercontent.com/46927877/52942536-2ecd6d00-3391-11e9-9bc7-951d141a29e4.jpeg)
 
 ### Design 2
-![](https://user-images.githubusercontent.com/46927877/52942540-2ffe9a00-3391-11e9-97d7-802635b4db3a.jpeg)
+![d2](https://user-images.githubusercontent.com/46927877/52942540-2ffe9a00-3391-11e9-97d7-802635b4db3a.jpeg)
 
 ### Design 3
 
-![](https://user-images.githubusercontent.com/46933228/52678514-eb6d9b80-2f57-11e9-8595-1c83f6f454cd.jpg)
+![d3](https://user-images.githubusercontent.com/46927877/52942551-32f98a80-3391-11e9-8339-46a2fd952091.jpeg)
 
 ### Design 4
 
-![](https://user-images.githubusercontent.com/46933228/52678517-ed375f00-2f57-11e9-9040-2c39c35d62d8.jpg)
+![d4](https://user-images.githubusercontent.com/46927877/52942561-34c34e00-3391-11e9-8eed-4300f3cba807.jpeg)
