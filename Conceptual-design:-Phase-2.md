@@ -70,6 +70,10 @@ Compatibility | 4| 0 | Datum | 0 | 0 |
 * Switching OFF system
 * Reminder system
 
+## Functional Tree vs Component Hierarchy
+
+![component](https://user-images.githubusercontent.com/46927877/52934480-93320180-337c-11e9-9376-7cbb3c595ce3.JPG)
+
 ## Interaction between Sub-System
 
 ### Switching ON system
