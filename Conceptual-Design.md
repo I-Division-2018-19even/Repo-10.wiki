@@ -49,7 +49,8 @@ Horizontal movement | sliding mechanism![](https://user-images.githubusercontent
 __Arm__ | simple arm ![](https://user-images.githubusercontent.com/46933228/52651612-7b88f200-2f12-11e9-937d-9c8e4e0dfe51.jpg) | human arm ![](https://user-images.githubusercontent.com/46933228/52651798-d9b5d500-2f12-11e9-8693-b7db169b00fb.jpg) | teddy bear ![](https://user-images.githubusercontent.com/46933228/52651872-ff42de80-2f12-11e9-9823-262e1cd935cd.jpg) | hammer ![](https://user-images.githubusercontent.com/46933228/52651963-2bf6f600-2f13-11e9-81b1-934f55870b4c.jpg) |
 
 ### Design 1
-![](https://user-images.githubusercontent.com/46933228/52678511-e7da1480-2f57-11e9-8fc0-eb5d75fcf3a5.jpg)
+
+![design 1](https://user-images.githubusercontent.com/46927877/52942536-2ecd6d00-3391-11e9-9bc7-951d141a29e4.jpeg)
 
 ### Design 2
 ![](https://user-images.githubusercontent.com/46933228/52678513-e90b4180-2f57-11e9-9b69-040dc7aaca0f.jpg)
