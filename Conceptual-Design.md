@@ -53,7 +53,7 @@ __Arm__ | simple arm ![](https://user-images.githubusercontent.com/46933228/5265
 ![design 1](https://user-images.githubusercontent.com/46927877/52942536-2ecd6d00-3391-11e9-9bc7-951d141a29e4.jpeg)
 
 ### Design 2
-![](https://user-images.githubusercontent.com/46933228/52678513-e90b4180-2f57-11e9-9b69-040dc7aaca0f.jpg)
+![](https://user-images.githubusercontent.com/46927877/52942540-2ffe9a00-3391-11e9-97d7-802635b4db3a.jpeg)
 
 ### Design 3
 
