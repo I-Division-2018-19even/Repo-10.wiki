@@ -8,8 +8,8 @@
 4. Portable
 5. Compatibility
 
-## Weightage to Objectives
-| Objectives | Weightage |
+## Weight-age to Objectives
+| Objectives | Weight-age |
 |------------|------------|
 Interactive and entertaining | 9 |
 Aesthetically pleasing | 8 |
@@ -57,6 +57,10 @@ Compatibility | 4| 0 | Datum | 0 | 0 |
 |       | Portable | -- | it has a huge build which make it difficult to move around |
 |       | Compatibility | 0 | It works on the same mechanism |
 
+## Selected Design
+
+As per score of PUGH chart selected design is design no. 3
+
 ## Clustering of Sub-Systems
  
 ![sub systems](https://user-images.githubusercontent.com/46927877/52934380-43ebd100-337c-11e9-8ffb-9c9efaf70b64.jpeg)
@@ -71,6 +75,12 @@ Compatibility | 4| 0 | Datum | 0 | 0 |
 * Reminder system
 
 ## Functional Tree vs Component Hierarchy
+
+### Functional tree
+
+![function tree](https://user-images.githubusercontent.com/46927877/52931093-13eb0080-3371-11e9-80d7-f8e42f74ae13.JPG)
+
+### Component Hierarchy
 
 ![component](https://user-images.githubusercontent.com/46927877/52934480-93320180-337c-11e9-9376-7cbb3c595ce3.JPG)
 
