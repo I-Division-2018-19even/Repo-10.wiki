@@ -63,7 +63,7 @@ As per score of PUGH chart selected design is design no. 3
 
 ## Clustering of Sub-Systems
  
-![sub systems](https://user-images.githubusercontent.com/46927877/52934380-43ebd100-337c-11e9-8ffb-9c9efaf70b64.jpeg)
+![sub systems](https://user-images.githubusercontent.com/46927877/52946722-c1263e80-339a-11e9-95e0-f10b169d6149.jpeg)
 
 ![legends](https://user-images.githubusercontent.com/46927877/52875572-a4abbb80-317a-11e9-8da1-9ee4034eecaf.JPG)
 
