@@ -58,8 +58,8 @@ Compatibility | 4| 0 | Datum | 0 | 0 |
 |       | Compatibility | 0 | It works on the same mechanism |
 
 ## Clustering of Sub-Systems
-
-![Sub-systems](https://user-images.githubusercontent.com/46927877/52874912-f2272900-3178-11e9-8804-6dad58223dc8.jpeg)
+ 
+![sub systems](https://user-images.githubusercontent.com/46927877/52934380-43ebd100-337c-11e9-8ffb-9c9efaf70b64.jpeg)
 
 ![legends](https://user-images.githubusercontent.com/46927877/52875572-a4abbb80-317a-11e9-8da1-9ee4034eecaf.JPG)
 
