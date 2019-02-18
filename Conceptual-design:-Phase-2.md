@@ -88,7 +88,7 @@ As per score of PUGH chart selected design is design no. 3
 
 ### Switching ON system
 
-|Switching ON system | |Position determination system|Switching OFF system|Reminder system|
+|Switching ON system | |Sensing system|Switching OFF system|Reminder system|
 |-|-|-|-|-|
 ||Energy Interaction|0|0|0|
 ||Data Interaction|1|0|1|
@@ -96,15 +96,15 @@ As per score of PUGH chart selected design is design no. 3
 ||Spatial Interaction|1|1|1|
 
 #### Explanation:
-Switching on and position determination system (Data) : Position determination gets the information about the position of the switch from switching on system.
+Switching on and sensing system (Data) : Position determination gets the information about the position of the switch from switching on system.
 
 Switching on and reminder system (Data) : Reminder system gets the command to start the timer.
 
 Switching on system is always in contact with all other systems.
 
-### Position determination system
+### Sensing system
 
-|Position determination system | |Switching ON system|Switching OFF system|Reminder system|
+|Sensing system | |Switching ON system|Switching OFF system|Reminder system|
 |-|-|-|-|-|
 ||Energy Interaction|0|1|0|
 ||Data Interaction|1|0|0|
@@ -112,17 +112,17 @@ Switching on system is always in contact with all other systems.
 ||Spatial Interaction|1|1|0|
 
 #### Explanation:
-Position determination system and switching off system (Energy) : Energy is transferred to turn off the switch.
+Sensing and switching off system (Energy) : Energy is transferred to turn off the switch.
 
-Position determination system and switching on system (Data): Position determination gets the information about the position of the switch from switching on system.
+Sensing and switching on system (Data): Position determination gets the information about the position of the switch from switching on system.
 
-Position determination system and switching on system (Spatial) : Both the systems are connected physically.
+Sensing system and switching on system (Spatial) : Both the systems are connected physically.
 
-Position determination system and switching off system (Spatial) : Both the systems are connected to each other.
+Sensing system and switching off system (Spatial) : Both the systems are connected to each other.
 
 ### Switching OFF system
 
-|Switching OFF system ||Switching ON system |Position determination system|Reminder system|
+|Switching OFF system ||Switching ON system |Sensing system|Reminder system|
 |-|-|-|-|-|
 ||Energy Interaction|0|1|0|
 ||Data Interaction|0|0|0|
@@ -130,16 +130,16 @@ Position determination system and switching off system (Spatial) : Both the syst
 ||Spatial Interaction|1|1|0|
 
 #### Explanation:
-Switching OFF system and position determination system (Energy): Energy is transferred from position determination system to turn off the switch.
+Switching OFF system and sensing system (Energy): Energy is transferred from position determination system to turn off the switch.
 
 Switching OFF system and switching on system (spatial) : Both systems are connected with each other.
 
-Switching OFF system and position determination system (spatial) : Both the systems are in contact with each other.
+Switching OFF system and sensing system (spatial) : Both the systems are in contact with each other.
 
 
 ### Reminder system
 
-|Reminder system | |Switching ON system|Position determination system|Switching OFF system|
+|Reminder system | |Switching ON system|sensing system|Switching OFF system|
 |-|-|-|-|-|
 ||Energy Interaction|0|0|0|
 ||Data Interaction|1|0|0|
