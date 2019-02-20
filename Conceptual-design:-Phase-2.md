@@ -70,7 +70,7 @@ As per score of PUGH chart selected design is design no. 3
 ## List of Sub-systems
 
 * Switching ON system
-* System system
+* Sensing system
 * Switching OFF system
 * Reminder system
 
