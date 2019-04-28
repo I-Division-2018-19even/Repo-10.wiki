@@ -15,8 +15,12 @@
     Timer:
 ![Timer subsystem](https://user-images.githubusercontent.com/46931592/56868745-3144e680-6a14-11e9-99ef-68f83b35b77f.jpg)
 
+### Bill of materials
+
 ## Subsystem 2 : Box and Switches
 ### 3d Model
  ![box](https://user-images.githubusercontent.com/46931592/56868776-c647df80-6a14-11e9-8b8a-b34943ea1ccc.JPG)
+
+### Bill of materials
 
     
