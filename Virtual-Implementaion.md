@@ -12,4 +12,9 @@
 ![Sprint1-3d](https://user-images.githubusercontent.com/46931592/56868565-8fbc9580-6a11-11e9-83fd-c283bb6761e2.JPG)
 
 ### Flowchart
+    Timer:
+![Timer subsystem](https://user-images.githubusercontent.com/46931592/56868745-3144e680-6a14-11e9-99ef-68f83b35b77f.jpg)
+
+## Subsystem 2 : Box and Switches
+###3d Model
     
