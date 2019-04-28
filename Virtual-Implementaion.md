@@ -5,4 +5,8 @@
     -Sensing switch:
 ![index](https://user-images.githubusercontent.com/46931592/56868612-41f45d00-6a12-11e9-9fbe-a3bc5151c4ab.jpeg)
     -Timer:
+![circuit dig](https://user-images.githubusercontent.com/46931592/56868646-98fa3200-6a12-11e9-9dd9-24296f2eaef0.jpeg)
+
+### 3d Model
+    Movement of arm:
 
