@@ -22,5 +22,19 @@
  ![box](https://user-images.githubusercontent.com/46931592/56868776-c647df80-6a14-11e9-8b8a-b34943ea1ccc.JPG)
 
 
-
-    
+##Bill of materials
+sl.n0|Part name|Description about part|Quantity required|Fabrication process if needed|
+------|------|-------------------------|----------------|------------------------------|
+1.|Aurdino mega|AT2560|1|-|
+2.|Bread board|-|1|-|
+3.|Servo motor|  |  |-|
+4.|Foam sheet| | | |
+5.|Acrylic sheet|| |Sanding and cutting to required shape|
+6.|Aluminium channel| | 1|-|
+7.|Foam sheet|8mm |2|-|
+8.|Nuts and bolts|  2mm|16|-|
+9.|M 4 bolts| 10mm|4|-|
+10.|M 5 bolts| 20mm|32|-|
+11.|M 2 bolts| 20mm|2|-|
+12.|L clamp |2 inch|16|-|
+13.|Nuts|5mm|32|-|   
