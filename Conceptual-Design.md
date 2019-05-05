@@ -6,7 +6,7 @@
 ![Black box](https://user-images.githubusercontent.com/46927877/52682685-44dcc700-2f66-11e9-8ce1-ad27d8003f0d.png)
 
 ## Glass Box
-![glass box](https://user-images.githubusercontent.com/46927877/52934380-43ebd100-337c-11e9-8ffb-9c9efaf70b64.jpeg)
+![glass box](https://user-images.githubusercontent.com/46927877/57198290-a5d8d180-6f8e-11e9-8556-bf8f2ced72c3.jpeg)
 
 
 ## User interaction and system behavior
