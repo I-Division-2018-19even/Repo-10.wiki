@@ -28,11 +28,6 @@ Sr.no|User Actions|System behavior|
 3.||Machine turns off the switch|  
   |||If more than one switch is turned on then machine turns off the switches sequentially.|
 |||Indicate that switch is off|
-### 4. Notifying
-Sr.no|User Actions|System behavior|
-|-----|--------|--------|
-4.||Machine starts the timer|
-|||Notifies after every 1 min|
 
 
 ## Function Tree
