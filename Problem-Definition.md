@@ -81,10 +81,9 @@ Objectives | Interactive and entertaining | Aesthetically pleasing| Safety | Por
 1) The machine should entertain by any form of music, light or fun element. 
 2) The machine should sense that the switch is turned on.
 3) The machine should try to turn the switch off.
-4) It should remind you every one minute.
 
 ## PROBLEM DEFINITION VERSION 1.3
 
 **Design an innovative, interactive and entertaining useless machine for the employees in an IT company which should be safe to use and aesthetically pleasing. It should be compatible with both ac mains as well as battery and should be portable. It should not occupy an area more than 2 X 2 feet and the weight of the machine should not exceed 1 kg.  It should not cost more than Rs. 4000. It should engage people for around 5 to 10 minutes. The machine should entertain by any form of music, light or fun element. The machine should try to sense that the switch is turned on and indicate it.
-The machine should also try to turn the switch  off. It should remind after every minute of use.**
+The machine should also try to turn the switch  off.**
  
