@@ -1,6 +1,6 @@
 ## Clustering of Sub-Systems
  
-![subsytems](https://user-images.githubusercontent.com/46927877/53067347-d665af00-34f9-11e9-81b0-a774ed7806a5.JPG)
+![subsytems](https://user-images.githubusercontent.com/46927877/57198801-d459ab00-6f94-11e9-870e-98dbfc29e51e.JPG)
 
 ## List of Sub-systems
 
