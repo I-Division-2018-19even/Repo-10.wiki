@@ -15,7 +15,7 @@
 
 ### Component Hierarchy
 
-![component](https://user-images.githubusercontent.com/46927877/52934480-93320180-337c-11e9-9376-7cbb3c595ce3.JPG)
+![component](https://user-images.githubusercontent.com/46927877/57198896-015a8d80-6f96-11e9-8b64-d1ea29757a7b.JPG)
 
 ## Interaction between Sub-System
 
