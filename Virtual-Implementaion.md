@@ -23,8 +23,10 @@
 
 
 ##Bill of materials
-sl.n0|Part name|Description about part|Quantity required|Fabrication process if needed|
-------|------|-------------------------|----------------|------------------------------|
+
+
+|sl.n0|Part name|Description about part|Quantity required|Fabrication process if needed|
+|------|------|-------------------------|----------------|------------------------------|
 1.|Aurdino mega|AT2560|1|-|
 2.|Bread board|-|1|-|
 3.|Servo motor|  |  |-|
@@ -37,4 +39,5 @@ sl.n0|Part name|Description about part|Quantity required|Fabrication process if 
 10.|M 5 bolts| 20mm|32|-|
 11.|M 2 bolts| 20mm|2|-|
 12.|L clamp |2 inch|16|-|
-13.|Nuts|5mm|32|-|   
+13.|Nuts|5mm|32|-| 
+14.|Switches|  |5|-|  
