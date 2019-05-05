@@ -1,12 +1,13 @@
-# Subsystem 1- Sensing switch ,movement of arm and remainder system
-## Interaction aspects details
+# Arm and its Movement
 
-|        | Subsystem 2 | 
-|--------|------------| 
-Energy interaction | 0 | 
-Data interaction|1  |
-Material interaction | 0| 
-Spacial interaction | 1 | 
+## Fabrication Plan
+
+|Part|Ready Made or Hand Made| Type of material|Fabrication process|Time needed | 
+|-|-|-|-|-| 
+|Arm|Hand made|Acrylic Sheet|Laser cutting|120 minutes|
+|Metallic servo motors (0-180)|Ready made|-|-|-|
+|Motor Housing Boxes|Hand made|Foam sheets|Cutting and pasting into appropriate shapes|120 minutes|
+|Aluminium Channel|Ready made|Aluminium|Cutting and Bolting|60 minutes|
 
 ## Explanation:
 Sensing - reminder system and Box - switch system (Data) : Sensing system gives the information about the state of switch.
