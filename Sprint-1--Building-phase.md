@@ -18,6 +18,7 @@ Sensing - reminder system and Box - switch system (Spatial) : Both the systems a
 ## Built subsystem 1 photo:
 
 
+
 # Subsystem 2- Box and switches
 ## Interaction aspects details
 
