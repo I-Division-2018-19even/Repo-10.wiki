@@ -16,6 +16,8 @@ Sensing - reminder system and Box - switch system (Spatial) : Both the systems a
 
 
 ## Built subsystem 1 photo:
+![48d7697d-7fbd-4439-9f20-305e57f8589b](https://user-images.githubusercontent.com/46931592/57195319-abbeba80-6f6e-11e9-9874-4c111b0b3c26.jpg)
+
 
 
 
