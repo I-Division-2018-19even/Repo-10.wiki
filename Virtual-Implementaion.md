@@ -22,7 +22,7 @@
  ![box](https://user-images.githubusercontent.com/46931592/56868776-c647df80-6a14-11e9-8b8a-b34943ea1ccc.JPG)
 
 
-##Bill of materials
+## Bill of materials
 
 
 |sl.n0|Part name|Description about part|Quantity required|Fabrication process if needed|
