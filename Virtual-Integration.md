@@ -7,6 +7,6 @@
 ## Flowchart:
 ![full system flow chart](https://user-images.githubusercontent.com/46931592/56868832-7cabc480-6a15-11e9-9d43-70a6b800a240.jpg)
  
-## Bill of materials:
+
 
 
