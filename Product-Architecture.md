@@ -4,7 +4,7 @@
 
 ## List of Sub-systems
 
-* Sensing - reminder system
+* Sensing system
 * Box - switch system
 
 ## Functional Tree vs Component Hierarchy
@@ -19,9 +19,9 @@
 
 ## Interaction between Sub-System
 
-### Sensing - Reminder system
+### Sensing system
 
-|Sensing - Reminder system | |Box - switch system|
+|Sensing system | |Box - switch system|
 |-|-|-|
 ||Energy Interaction|0|
 ||Data Interaction|1|
@@ -30,13 +30,13 @@
 
 #### Explanation:
 
-Sensing - reminder system and Box - switch system (Data) : Sensing system gives the information about the state of switch.
+Sensing system and Box - switch system (Data) : Sensing system gives the information about the state of switch.
 
-Sensing - reminder system and Box - switch system (Spatial) : Both the systems are connected to each other electrically. 
+Sensing system and Box - switch system (Spatial) : Both the systems are connected to each other electrically. 
 
 ### Box - switch system
 
-|Box - switch system | |Sensing - reminder system|
+|Box - switch system | |Sensing system|
 |-|-|-|
 ||Energy Interaction|0|
 ||Data Interaction|1|
@@ -45,9 +45,9 @@ Sensing - reminder system and Box - switch system (Spatial) : Both the systems a
 
 #### Explanation:
 
-Box - switch system and Sensing - reminder system (Data) : Box - switch system receives information about the state of the switch from sensing - reminder system
+Box - switch system and Sensing system (Data) : Box - switch system receives information about the state of the switch from sensing system
 
-Box - switch system and Sensing - reminder system (Spatial) : Both the systems are connected to each other electrically.
+Box - switch system and Sensing system (Spatial) : Both the systems are connected to each other electrically.
 
 
 
