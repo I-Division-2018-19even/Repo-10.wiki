@@ -11,7 +11,7 @@
 
 ### Functional tree
 
-![function tree](https://user-images.githubusercontent.com/46927877/52931093-13eb0080-3371-11e9-80d7-f8e42f74ae13.JPG)
+![function tree](https://user-images.githubusercontent.com/46927877/57198291-a6716800-6f8e-11e9-8ea8-8ab8746466f9.JPG)
 
 ### Component Hierarchy
 
