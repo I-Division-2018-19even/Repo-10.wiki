@@ -1,6 +1,15 @@
-## Sprint 2
- 
-### Box and Switch System
+## Box and Switch System
+
+## Fabrication Plan
+
+|Part|Ready Made or Hand Made| Type of material|Fabrication process|Time needed | 
+|-|-|-|-|-| 
+|Arduino mega|Ready made|-|-||
+|Bread board|Ready made|-|-||
+|Box|Hand made|Foam sheet | Cutting to required shape|150 minutes|
+|Top face|Hand made|Acrylic sheet|Laser Cutting|50 minutes|
+|Switches| Ready made |-|-| |
+|IC 7805|Ready made||||
 
 ## Interaction aspects details
 
