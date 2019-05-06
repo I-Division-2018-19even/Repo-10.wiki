@@ -1,0 +1,2 @@
+In today's world of competition, people always get stressed. And if they are IT professionals then this stress is even more. We were given a need statement of designing a useless machine which relieves stress, is interacting and entertaining for IT professionals. Useless machine is a machine which serves no purpose. It can be used for passing your time, relieving your stress or for entertainment. So as per our need statement we designed a useless machine, which we call as Tik-Tok.
+           
