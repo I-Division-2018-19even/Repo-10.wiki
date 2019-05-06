@@ -13,8 +13,8 @@
 
 
 ### Circuit Diagram
-    -Sensing switch:
-![index](https://user-images.githubusercontent.com/46931592/56868612-41f45d00-6a12-11e9-9fbe-a3bc5151c4ab.jpeg)
+    -Sensing:
+![index](https://user-images.githubusercontent.com/46927877/57205863-2d4e3100-6fdf-11e9-8ec3-eb521d5ee242.JPG)
  
 
 ## Bill of materials
