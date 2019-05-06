@@ -38,6 +38,7 @@
 ![flow](https://user-images.githubusercontent.com/46927877/57207658-ae5ff500-6fec-11e9-9bc2-9381cd4c010f.jpg)
 
 ### Circuit Diagram
+![sprt2](https://user-images.githubusercontent.com/46927877/57207821-8cb33d80-6fed-11e9-868e-16d61c9b734c.JPG)
 
 ## Bill of materials
 
