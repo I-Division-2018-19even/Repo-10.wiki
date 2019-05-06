@@ -30,25 +30,33 @@
 
 
 ## Subsystem 2 : Box and Switch System
+
 ### 3d Model
  ![box](https://user-images.githubusercontent.com/46931592/56868776-c647df80-6a14-11e9-8b8a-b34943ea1ccc.JPG)
 
+### Flow Chart
+
+### Circuit Diagram
 
 ## Bill of materials
 
 
-|sl.n0|Part name|Description about part|Quantity required|Fabrication process if needed|
+|Sl No.|Part name|Description about part|Quantity required|Fabrication process if needed|
 |------|------|-------------------------|----------------|------------------------------|
-1.|Aurdino mega|AT2560|1|-|
+1.|Arduino mega|AT2560|1|-|
 2.|Bread board|-|1|-|
-3.|Foam sheet| | | |
-4.|Acrylic sheet|| |Sanding and cutting to required shape|
-5.|Aluminium channel| | 1|-|
-6.|Foam sheet|8mm |2|-|
-7.|Nuts and bolts|  2mm|16|-|
-8.|M 4 bolts| 10mm|4|-|
-9.|M 5 bolts| 20mm|32|-|
-10.|M 2 bolts| 20mm|2|-|
-11.|L clamp |2 inch|16|-|
-12.|Nuts|5mm|32|-| 
-13.|Switches|  |5|-|  
+3.|Foam sheet|50 mm x 50 mm|1 | Cutting to required shape|
+4.|Acrylic sheet|For top of the box|1|Laser Cutting|
+5.|M 5 bolts| 20 mm|32|-|
+6.|L clamp |2 inch|16|-|
+7.|Nuts|5 mm|32|-| 
+8.|Switches|  |5|-| 
+9.|IC 7805|Voltage regulator|2|-|
+10.|PCB|-|1|Soldering|
+11.|Power adapter|12V power supply|1|-|
+12.|LED|-|1|-|
+13.|Peizo Buzzer|-|1|-|
+14.|Resistors|1100 ohms|6|-|
+15.|Jumper wires|Male to male|11|-|
+16.|Single strand wires|-|2 pkts|-|
+
