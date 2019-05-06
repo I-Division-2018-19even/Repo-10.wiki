@@ -8,8 +8,8 @@
 
 
 ### Flowchart
-    Timer:
-![Timer subsystem](https://user-images.githubusercontent.com/46931592/56868745-3144e680-6a14-11e9-99ef-68f83b35b77f.jpg)
+    Sensing:
+![Timer subsystem](https://user-images.githubusercontent.com/46927877/57205859-28897d00-6fdf-11e9-9b0a-d0e3d0cb4e29.jpg)
 
 
 ### Circuit Diagram
