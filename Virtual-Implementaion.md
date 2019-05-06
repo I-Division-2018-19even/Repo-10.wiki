@@ -35,6 +35,7 @@
  ![box](https://user-images.githubusercontent.com/46931592/56868776-c647df80-6a14-11e9-8b8a-b34943ea1ccc.JPG)
 
 ### Flow Chart
+![flow](https://user-images.githubusercontent.com/46927877/57207658-ae5ff500-6fec-11e9-9bc2-9381cd4c010f.jpg)
 
 ### Circuit Diagram
 
